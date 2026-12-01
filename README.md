@@ -9,8 +9,8 @@ Entry for the make.fun bounty
 ($1,325, 10 places paid, entries close 14 December 2026 18:00 CST).
 
 **Token Radar** reads a sealed snapshot of 758 DefiLlama protocols and ranks every
-pre-token protocol — the 40 on the watchlist plus every other rankable one below the
-$50M floor, 289 rows in all — by the implied value of its token launch, each with a
+pre-token protocol — the 40 on the watchlist plus 158 other rankable ones below the
+$50M floor, 198 rows in all — by the implied value of its token launch, each with a
 seven-step farm plan. Protocols whose token already trades are set aside with their
 market caps, never mixed into the ranking.
 
